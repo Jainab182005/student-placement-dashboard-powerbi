@@ -26,6 +26,4 @@ Developed an interactive Power BI dashboard to analyze student placement data an
 - Power Query
 - Data Analysis
 
-## Dashboard Preview
 
-(Add your dashboard screenshot here.)
